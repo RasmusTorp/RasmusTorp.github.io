@@ -9,11 +9,11 @@ last_name: Torp
 contact_note: >
   Feel free to reach out via email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  PhD student in Computer Science at Dartmouth College. Research in adversarial machine learning, privacy, and robustness.
+  Rasmus Torp is a Computer Science PhD student at Dartmouth College researching adversarial machine learning, training data privacy, AI security, and data attribution.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: adversarial machine learning, AI security, privacy, robustness, representation learning, Dartmouth
+keywords: adversarial machine learning, AI security, training data privacy, data attribution, model inversion, adversarial robustness, AI safety, Dartmouth
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -375,6 +375,7 @@ filtered_bibtex_keywords:
     award_name,
     bibtex_show,
     blog,
+    category,
     code,
     dimensions,
     eprint,
@@ -388,13 +389,14 @@ filtered_bibtex_keywords:
     preview,
     selected,
     slides,
+    status,
     supp,
     video,
     website,
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

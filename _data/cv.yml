@@ -19,6 +19,7 @@ cv:
         start_date: 2024-09-01
         highlights:
           - "Advised by Adam Breuer"
+          - "Expected graduation: 2029"
           - "Dartmouth PhD in Innovation Fellow (2025–Present)"
 
       - institution: Technical University of Denmark (DTU)
@@ -29,7 +30,48 @@ cv:
         start_date: 2021-09-01
         end_date: 2024-06-01
 
-    Experience:
+    Publications and Preprints:
+      - title: "Adaptive Model Inversion Attacks Generalize a Privacy-Robustness Tradeoff"
+        authors:
+          - Shailen Smith
+          - Rasmus Torp
+          - Adam Breuer
+        publisher: "ICLR 2027 (accepted; to appear)"
+        releaseDate: 2027-01-01
+        url: https://arxiv.org/abs/2610.07677
+
+      - title: "Reducing Information Dependency Does Not Cause Training Data Privacy. Adversarially Non-Robust Features Do."
+        authors:
+          - "Rasmus Torp*"
+          - "Shailen K. Smith*"
+          - Adam Breuer
+        publisher: "ICLR 2026"
+        releaseDate: 2026-01-01
+        url: https://openreview.net/forum?id=BnEG8pn3pK
+        summary: "*Equal contribution."
+
+      - title: "Attribution-Based Compensation Is Incentive-Incompatible for LLMs"
+        authors:
+          - "Matthew Keating*"
+          - "Rasmus Torp*"
+          - Shailen Smith
+          - Michael A. Casey
+          - Adam Breuer
+        publisher: "NeurIPS 2026 ATTRIB Workshop"
+        releaseDate: 2026-12-01
+        url: https://arxiv.org/abs/2611.35652
+        summary: "*Equal contribution."
+
+      - title: "Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies"
+        authors:
+          - Rasmus Torp
+          - Manzi Fabrice Niyigaba
+          - Adam Breuer
+        publisher: "arXiv preprint"
+        releaseDate: 2026-11-26
+        url: https://arxiv.org/abs/2611.35515
+
+    Research and Industry Experience:
       - company: SimCorp
         position: Student AI Engineer
         location: Copenhagen, Denmark
@@ -37,14 +79,13 @@ cv:
         end_date: 2024-06-01
         summary: Conducted research on AI systems, including time-series modeling and retrieval-augmented generation (RAG), within a large financial technology company.
 
-    Awards:
+    Awards and Fellowships:
       - title: Dartmouth PhD in Innovation Fellowship
         date: 2025-08-07
         awarder: Dartmouth College
         summary: Selective entrepreneurship and technology-transfer fellowship supporting researchers interested in translating academic research into real-world impact.
 
-
-    Service & Affiliations:
+    Academic Service and Affiliations:
       - title: "Member, OpenAI Privacy Academic Red Team"
         date: 2026
         awarder: OpenAI
@@ -55,17 +96,17 @@ cv:
         awarder: NeurIPS
         summary: Served as a reviewer for the Conference on Neural Information Processing Systems (NeurIPS).
 
-    Publications:
-      - title: "Reducing information dependency does not cause training data privacy. Adversarially non-robust features do."
-        authors:
-          - Rasmus Torp
-          - Shailen Smith
-          - Adam Breuer
-        publisher: ICLR 2026
-        releaseDate: 2026-01-01
-        summary: Supported by an OpenAI Cybersecurity Research Grant.
+    Teaching Experience:
+      - name: "The Dark Side of AI/ML: Security, Privacy, Fairness, & Interpretability"
+        summary: "Head Teaching Assistant, Dartmouth College."
+      - name: "Introduction to Programming and Computation"
+        summary: "Head Teaching Assistant, Dartmouth College."
+      - name: "Statistical Evaluation of Artificial Intelligence and Data"
+        summary: "Head Teaching Assistant, Technical University of Denmark (DTU)."
+      - name: "Introduction to Statistics"
+        summary: "Teaching Assistant, Technical University of Denmark (DTU)."
 
-    Skills:
+    Technical Skills:
       - name: Programming Languages
         icon: fa-solid fa-code
         keywords: "Python, R, SQL, Java, C#, F#"
