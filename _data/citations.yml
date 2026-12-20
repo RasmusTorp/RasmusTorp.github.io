@@ -2,6 +2,6 @@ metadata:
   last_updated: '2026-06-08'
 papers:
   VYMmkcoAAAAJ:u5HHmVD_uO8C:
-    citations: 0
+    citations: 3
     title: Reducing information dependency does not cause training data privacy. Adversarially non-robust features do.
     year: '2026'
