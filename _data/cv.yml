@@ -86,10 +86,10 @@ cv:
         summary: Selective entrepreneurship and technology-transfer fellowship supporting researchers interested in translating academic research into real-world impact.
 
     Academic Service and Affiliations:
-      - title: "Member, OpenAI Privacy Academic Red Team"
+      - title: "Academic Red Teaming, OpenAI Privacy"
         date: 2026
         awarder: OpenAI
-        summary: Invited as an academic red teamer performing robustness evaluation for OpenAI Privacy.
+        summary: Participated through my research lab in academic red teaming for OpenAI's privacy team.
 
       - title: "Reviewer, NeurIPS"
         date: 2026

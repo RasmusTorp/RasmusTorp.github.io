@@ -31,8 +31,10 @@ latest_posts:
   limit: 3
 ---
 
-I am a third-year PhD student in Computer Science at [Dartmouth College](https://web.cs.dartmouth.edu/), advised by [Adam Breuer](https://www.adambreuer.com/). My research focuses on adversarial machine learning, AI security, and privacy. I am also a member of the OpenAI Privacy Academic Red Team.
+I am a third-year PhD student in Computer Science at [Dartmouth College](https://web.cs.dartmouth.edu/), advised by [Adam Breuer](https://www.adambreuer.com/). My research focuses on adversarial machine learning, AI security, privacy, and safety. I have also participated in academic red teaming for OpenAI's privacy team.
 
-I study how machine learning systems can be manipulated and what these vulnerabilities reveal about how models learn. My research has investigated [why neural networks expose their training data](/research/#conference-papers), [how AI developers can manipulate attribution-based compensation mechanisms](/research/#workshop-papers), and [how vulnerabilities in foundation models transfer across downstream systems](/research/#preprints).
+I study when evaluations of machine learning systems give us misplaced confidence in their privacy, robustness, or safety. My research examines how those conclusions change when [an attacker adapts to a defense](https://arxiv.org/abs/2610.07677), a developer has a financial stake in an evaluation, or several systems share a vulnerable component.
 
-More recently, I have become interested in the safety of model distillation, particularly how behaviors and biases can transfer between language models through seemingly unrelated training data.
+My work has investigated [the relationship between training data reconstruction and adversarial robustness](https://arxiv.org/abs/2607.12354), [how AI developers can manipulate attribution-based compensation mechanisms](https://arxiv.org/abs/2611.35652), and [how vulnerabilities in foundation models transfer across independently developed systems](https://arxiv.org/abs/2611.35515).
+
+I am particularly interested in the intersection of AI, copyright, and economic incentives, including how we can reliably attribute the contributions of training data and fairly compensate creators. More recently, I have also become interested in how safety-related behaviors transfer between language models during distillation.
